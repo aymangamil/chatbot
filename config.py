@@ -1,0 +1,4 @@
+EMBEDDING_MODEL = "BAAI/bge-m3"
+LLM_MODEL = "Qwen/Qwen2.5-7B-Instruct-AWQ" 
+VECTOR_DIM = 1024
+TOP_K = 5

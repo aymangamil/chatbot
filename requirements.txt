@@ -1,0 +1,15 @@
+# FastAPI
+fastapi==0.95.2
+uvicorn==0.23.1
+
+# Data processing
+numpy==1.25.2
+pydantic==1.10.12
+
+# Transformers & embeddings
+torch==2.2.0
+sentence-transformers==2.2.2
+transformers==4.38.0
+accelerate==0.22.0
+
+
